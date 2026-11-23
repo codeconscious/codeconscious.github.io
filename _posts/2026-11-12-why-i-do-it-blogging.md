@@ -8,15 +8,9 @@ This came to mind recently when I realized that I'll have been writing this blog
 
 But... why do I continue?
 
-It's kind of a paradox that part of the reason I do this is to provide helpful information for other software engineers (such as [jumping to specific lines in VS Code](https://codeconscious.github.io/2024/08/23/vs-code-line-numbers.html)), yet I don't advertise or tell anyone about this blog. It has neither analytics nor a comment system, and as far as I'm aware, it currently boasts zero readers.
+It's kind of a paradox that part of the reason I do this is to provide helpful information for other software engineers (such as [jumping to specific lines in VS Code](https://codeconscious.github.io/2024/08/23/vs-code-line-numbers.html)), yet I don't advertise or tell anyone about this blog. It has neither analytics nor a comment system, and as far as I'm aware, it currently boasts zero readers. Has anyone ever actually read *any* of my posts? Right now, your guess is, quite literally, as good as mine. As far as I know, only one person even *knows* about this blog, and that was by pure chance. (To be clear, this is not a complaint. I prefer flying under the radar anyway.)
 
-Has anyone ever actually read *any* of my posts? Right now, your guess is, quite literally, as good as mine.
-
-(The only person that I know even *knows* of this blog is a former coworker who only learned about it inadvertently when they asked if I have a personal GitHub account when they left my team and found it through there.)
-
-And to be clear, that's in no way a complaint. I'm fine with—and even prefer—flying fully under the radar.
-
-But again, why do I continue this blog?
+So again, why do I continue this blog?
 
 I don't have a great answer, honestly.
 
@@ -32,4 +26,4 @@ Of course, this means that I also don't get the occasional comment that such-and
 
 Also, looking back at my own older posts can be interesting. It's always nice to remember small accomplishments like [completing the Ruby koans](https://codeconscious.github.io/2024/01/08/ruby-koans.html) (which I'd completely forgotten about!) or [creating my first NuGet package for .NET](https://codeconscious.github.io/2024/01/08/first-nuget-package.html), for example. Maybe that's another plus: having a blog motivates me to do things.
 
-In any case, I intend to keep blogging as I have. If you're a human reading this or any other of my posts, thank you for taking the time to do!
+In any case, I intend to keep blogging as I have. If you're a human reading this or any other of my posts, thank you for taking the time to do so!
