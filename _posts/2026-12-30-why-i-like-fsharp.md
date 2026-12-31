@@ -10,13 +10,13 @@ For better or for worse, we might be moving toward a future where humans are not
 
 Currently, my go-to language is F#.
 
-As mentioned in [my previous post in this series](/2026/12/07/why-i-do-fp.html), since I already knew .NET and C# before becoming curious about functional programming (FP) and F# was already installed as a part of .NET, F# was the natural language to try out. As a .NET language, it's also open-source, cross-platform, and has full access to the large .NET ecosystem.
+As mentioned in [my previous post in this series](/2026/12/07/why-i-do-fp.html), since I already knew .NET and C# before becoming curious about functional programming (FP) and F# was already installed as a part of .NET, F# was the natural language to try out. As a .NET language, it's also open-source, cross-platform, and has full access to the large .NET ecosystem. It also [supports scripting and has a REPL](https://learn.microsoft.com/en-us/dotnet/fsharp/tools/fsharp-interactive/), which makes experimentation easier.
 
-I thought it might be interesting to share samples of code I've written that demonstrate some of F#'s features and style that I like. This won't be anywhere near exhaustive, and I won't dig much into the details, but it could be a decent quick introduction to the language. (Incidentally, I'm sure all of the code can be improved in various ways.)
+So, I thought it might be interesting to share samples of code I've written that demonstrate some of F#'s features and style that I like. This won't be anywhere near exhaustive, and I won't dig much into the details, but it could be a decent quick introduction to the language. (Incidentally, I'm sure all of the code can be improved in various ways. I'm not claiming it's *good* code...)
 
 To be clear, my goal here is to share code that I wrote, like, and learned from, and to briefly introduce F# since it's a niche language, but I'm not necessarily trying to convince anyone to actually use F#. Still, I'll include some general resources at the end just in case, as I do think it's worth at least a look at some of its ideas whether you use it or not, especially if you're unfamiliar with FP languages.
 
-Also, some examples leverage [the F#+ library](https://github.com/fsprojects/FSharpPlus/), which enables writing more FP-style code than you would see in pure F#. However, it's use is completely optional, and I'm reasonably confident most people don't use it. Personally, though, I've found it very helpful for FP study and applying some of the concepts I've [learned in Haskell](/2026/06/20/haskell.html), and I find it a joy to use, so I've been adding it to all of of my .NET solutions.
+Also, some examples leverage [the F#+ library](https://github.com/fsprojects/FSharpPlus/), which enables writing more FP-style code than you would see in pure F#. (I suppose you can consider it like writing more Haskell-like code in F#.) However, it's use is completely optional, and I'm reasonably confident most people don't use it. Personally, though, I've found it very helpful for FP study and applying some of the concepts I've [learned in Haskell](/2026/06/20/haskell.html), and I find it a joy to use, so I've been adding it to all of of my .NET solutions.
 
 Okay, let's get started already!
 
@@ -52,7 +52,7 @@ let private run args : Result<unit, CommandError> =
 I arguably went a bit overboard with the custom operators, but I love the way this code looks and reads. Of course, it requires some FP knowledge to understand, but I still think it's quite clear beyond that.
 
 Some highlights:
-1. Cleaner syntax than C#: fewer parentheses and brackets, no semicolons, no need to label types thanks to type inference, and no need for null checks.
+1. Clean syntax: fewer parentheses and brackets, no semicolons, no need to label types thanks to type inference, and no need for null checks.
 2. The `monad` [computation expression](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/computation-expressions) (CE) from F#+ used with the `Result` monad, which automatically short-circuits at the first error elegantly without requiring manually peppering the code with conditionals.
 3. The `lmap` function also comes from F#+, and `lmap Json Ok` is equivalent to `(Json >> Ok)`, which itself is [function composition](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/functions/#function-composition). I decided to try out `lmap` as result of a brief investigation into profunctors.
 
@@ -196,9 +196,13 @@ Another simple function composition example in which I combine four functions in
 
 ## Final Words
 
-You might or might not like this style of coding—and that's fine! At the least, perhaps this breakneck tour was a bit interesting. One of F#'s strengths as an FP-first language is that it's still multi-paradigm and allows you to only use FP as much as you want. It's possible to write in more OOP style, as F# has [classes](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/classes), [interfaces](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/interfaces), [methods](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/members/methods), etc.
+You might or might not like this style of coding—and that's fine! At the least, perhaps this breakneck tour was a bit interesting.
 
-Bonus: If you're interested but Microsoft is a non-starter for you, check out [OCaml](https://ocaml.org/), the language that largely inspired F#. They are quite similar, so if you know one, you already know a lot of the other. They each have their own extras, though. (For example, while F# has CEs, OCaml has [polymorphic variants](https://ocaml.org/manual/5.5/polyvariant.html) and [GADTs](https://ocaml.org/manual/5.5/gadts-tutorial.html).)
+One of F#'s strengths as an FP-first language is that it remains multi-paradigm and allows you to only use FP as much as you want. It's possible to [write OOP F#](https://fsharpforfunandprofit.com/series/object-oriented-programming-in-fsharp/) since it supports [classes](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/classes), [interfaces](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/interfaces), [methods](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/members/methods), etc., and has [interop with C#](https://zetcode.com/fsharp/csharp-interop/).
+
+I still have a lot to learn about it myself. I haven't used [units of measure](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/units-of-measure) or [Fable](https://fable.io/docs/index.html) (for targeting other languages), for example.
+
+Bonus: If you're generally interested but Microsoft is a non-starter for you, check out [OCaml](https://ocaml.org/), the language that largely inspired F#. They are quite similar, so if you know one, you already know a lot of the other. They each have their own extras, though. (For example, while F# has CEs, OCaml has [polymorphic variants](https://ocaml.org/manual/5.5/polyvariant.html), [GADTs](https://ocaml.org/manual/5.5/gadts-tutorial.html), and very fast compiler.) I might write about it too once I get more experience with it.
 
 Thanks for reading!
 
@@ -208,6 +212,8 @@ Thanks for reading!
 1. [F# documentation](https://learn.microsoft.com/en-us/dotnet/fsharp/)
 1. [F Sharp (programming language)](https://en.wikipedia.org/wiki/F_Sharp_(programming_language)) (Wikipedia)
 1. [Learn F# in *y* minutes](https://learnxinyminutes.com/fsharp/)
+1. [F# by example](https://camilotk.github.io/fsharp-by-example/)
 1. [Try F#](https://try.fsharp.org/)
 1. [F# for Fun and Profit](https://fsharpforfunandprofit.com/)
 1. [Worse is better: C# versus F#](https://blog.ploeh.dk/2026/09/08/worse-is-better-c-versus-f/) (Mark Seemann)
+1. [F# and C# interop](https://zetcode.com/fsharp/csharp-interop/) (ZetCode)
