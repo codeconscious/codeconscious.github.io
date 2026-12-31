@@ -196,7 +196,7 @@ Another simple function composition example in which I combine four functions in
 
 ## Final Words
 
-You might or might not like this style of coding—and that's fine! At the least, perhaps this breakneck tour was a bit interesting.
+You might or might not like this style of coding—and that's fine! At the least, perhaps this breakneck tour was a bit interesting. I didn't include more standard entries like [options](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/options), [results](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/results), or [the pipeline operator](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/functions/#pipelines), all of which can be found in other languages too.
 
 One of F#'s strengths as an FP-first language is that it remains multi-paradigm and allows you to only use FP as much as you want. It's possible to [write OOP F#](https://fsharpforfunandprofit.com/series/object-oriented-programming-in-fsharp/) since it supports [classes](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/classes), [interfaces](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/interfaces), [methods](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/members/methods), etc., and has [interop with C#](https://zetcode.com/fsharp/csharp-interop/).
 
