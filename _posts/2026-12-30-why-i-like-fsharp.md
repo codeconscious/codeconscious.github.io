@@ -199,7 +199,8 @@ Thanks for reading!
 ## Resources
 
 1. [F# documentation](https://learn.microsoft.com/en-us/dotnet/fsharp/)
-2. [F Sharp (programming language)](https://en.wikipedia.org/wiki/F_Sharp_(programming_language)) (Wikipedia)
+1. [F Sharp (programming language)](https://en.wikipedia.org/wiki/F_Sharp_(programming_language)) (Wikipedia)
 1. [Learn F# in *y* minutes](https://learnxinyminutes.com/fsharp/)
+1. [Try F#](https://try.fsharp.org/)
 1. [F# for Fun and Profit](https://fsharpforfunandprofit.com/)
 1. [Worse is better: C# versus F#](https://blog.ploeh.dk/2026/09/08/worse-is-better-c-versus-f/) (Mark Seemann)
