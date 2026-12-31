@@ -1,21 +1,28 @@
 # Why I Like F#
 
+## Prelude
+
 I like hearing about programmer's preferred languages. We all have different ways of thinking about and approaching code, and this comes across in the languages that we're attracted to. I think arguing about the *best* language is pointless, but hearing individual preferences is interesting.
 
 For better or for worse, we might be moving toward a future where humans are not deeply involved in the coding process. Given that, it's arguable that humans' programming language preferences matter less than ever. But as I've mentioned before, even if I leverage AI, programming itself is still fun and interesting, and I don't intend to completely stop doing it personally. Also, I'm interested in potential benefits of using FP languages with LLMs as well.
 
-Currently, my go-to language is F#. I never expected it would supplant C#, my former favorite language, but it has.
+## About This Post
+
+Currently, my go-to language is F#.
 
 As mentioned in [my previous post in this series](/2026/12/07/why-i-do-fp.html), since I already knew .NET and C# before becoming curious about functional programming (FP) and F# was already installed as a part of .NET, F# was the natural language to try out. As a .NET language, it's also open-source, cross-platform, and has full access to the large .NET ecosystem.
 
 I thought it might be interesting to share samples of code I've written that demonstrate some of F#'s features and style that I like. This won't be anywhere near exhaustive, and I won't dig much into the details, but it could be a decent quick introduction to the language. (Incidentally, I'm sure all of the code can be improved in various ways.)
 
-To be clear, my goal here is to share code that I wrote, like, and learned from, and to briefly introduce F# since it's a niche language, but I'm not necessarily trying to convince anyone to actually use F#. Still, I'll include some general resources at the end just in case, as I do think it's worth at least a look at some of its ideas.
+To be clear, my goal here is to share code that I wrote, like, and learned from, and to briefly introduce F# since it's a niche language, but I'm not necessarily trying to convince anyone to actually use F#. Still, I'll include some general resources at the end just in case, as I do think it's worth at least a look at some of its ideas whether you use it or not, especially if you're unfamiliar with FP languages.
 
 Also, some examples leverage [the F#+ library](https://github.com/fsprojects/FSharpPlus/), which enables writing more FP-style code than you would see in pure F#. However, it's use is completely optional, and I'm reasonably confident most people don't use it. Personally, though, I've found it very helpful for FP study and applying some of the concepts I've [learned in Haskell](/2026/06/20/haskell.html), and I find it a joy to use, so I've been adding it to all of of my .NET solutions.
 
+Okay, let's get started already!
 
-## "monad" CE for error-handling
+## Code Samples
+
+### "monad" CE for error-handling
 
 ```fsharp
 let private run args : Result<unit, CommandError> =
@@ -50,7 +57,7 @@ Some highlights:
 3. The `lmap` function also comes from F#+, and `lmap Json Ok` is equivalent to `(Json >> Ok)`, which itself is [function composition](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/functions/#function-composition). I decided to try out `lmap` as result of a brief investigation into profunctors.
 
 
-## "applicative" CE for validation
+### "applicative" CE for validation
 
 ```fsharp
 module SettingsValidation =
@@ -100,7 +107,7 @@ Some highlights:
 4. I named the `comma化` using a Japanese character. (I know, I know—just having some fun.)
 
 
-## Active Patterns
+### Active Patterns
 
 ```fsharp
 let isExcluded tags =
@@ -129,7 +136,7 @@ Highlights:
 2. The `function` keyword indicates [pattern matching function syntax](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/match-expressions), which allows elision of the explicit parameter in pattern matching. (I'm not sure why it's named `function`, though...)
 
 
-## JSON type provider
+### JSON type provider
 
 ```fsharp
 [<Literal>]
@@ -172,7 +179,7 @@ type Settings = SettingsProvider.Root
 
 Highlight: This shows a [type provider](https://learn.microsoft.com/en-us/dotnet/fsharp/tutorials/type-providers/). Specifically, this [JSON type provider](https://fsprojects.github.io/FSharp.Data/library/JsonProvider.html) allowed me to declare a JSON sample that's used as a template to read JSON files of the same layout with static typing (e.g., `settings.ArtistReplacementPatterns` as a properly typed string array). I wrote about this feature last year in "[Learning F# Type Providers via Audio Tag Tools](/2025/06/29/audio-tag-tools.html)."
 
-## Function Composition
+### Function Composition
 
 ```fsharp
 let scrubText patterns =
