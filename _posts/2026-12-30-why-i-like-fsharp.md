@@ -8,9 +8,9 @@ Currently, my go-to language is F#. I never expected it would supplant C#, my fo
 
 As mentioned in [my previous post in this series](/2026/12/07/why-i-do-fp.html), since I already knew .NET and C# before becoming curious about functional programming (FP) and F# was already installed as a part of .NET, F# was the natural language to try out. As a .NET language, it's also open-source, cross-platform, and has full access to the large .NET ecosystem.
 
-I thought it might be interesting to share samples of code I've written that demonstrate some of F#'s features and style that I like. This won't be anywhere near exhaustive, and I won't dig much into the details, but it could be a decent quick introduction to the language. (Incidentally, I'm sure all of the code can be improved in various ways.) I'll include some general resources at the end too.
+I thought it might be interesting to share samples of code I've written that demonstrate some of F#'s features and style that I like. This won't be anywhere near exhaustive, and I won't dig much into the details, but it could be a decent quick introduction to the language. (Incidentally, I'm sure all of the code can be improved in various ways.)
 
-To be clear, my goal isn't necessarily to convince anyone to try F#. I just want to share code that I wrote that I like and that I learned from. Code is fun!
+To be clear, my goal here is to share code that I wrote, like, and learned from, and to briefly introduce F# since it's a niche language, but I'm not necessarily trying to convince anyone to actually use F#. Still, I'll include some general resources at the end just in case, as I do think it's worth at least a look at some of its ideas.
 
 Also, some examples leverage [the F#+ library](https://github.com/fsprojects/FSharpPlus/), which enables writing more FP-style code than you would see in pure F#. However, it's use is completely optional, and I'm reasonably confident most people don't use it. Personally, though, I've found it very helpful for FP study and applying some of the concepts I've [learned in Haskell](/2026/06/20/haskell.html), and I find it a joy to use, so I've been adding it to all of of my .NET solutions.
 
