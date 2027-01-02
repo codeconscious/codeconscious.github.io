@@ -8,6 +8,8 @@ For better or for worse, we might be moving toward a future where humans are not
 
 ## About This Post
 
+> I still cant believe I actually liked a microsoft product but #fsharp is genuinely great and builds on what ocaml does really well. [Seen [on BlueSky](https://bsky.app/profile/ixxafel.bsky.social/post/3n63bmeiet22n)]
+
 Currently, my go-to language is F#.
 
 As mentioned in [my previous post in this series](/2026/12/07/why-i-do-fp.html), since I already knew .NET and C# before becoming curious about functional programming (FP) and F# was already installed as a part of .NET, F# was the natural language to try out. As a .NET language, it's also open-source, cross-platform, and has full access to the large .NET ecosystem. It also [supports scripting and has a REPL](https://learn.microsoft.com/en-us/dotnet/fsharp/tools/fsharp-interactive/), which makes experimentation easier.
@@ -17,6 +19,9 @@ So, I thought it might be interesting to share samples of code I've written that
 To be clear, my goal here is to share code that I wrote, like, and learned from, and to briefly introduce F# since it's a niche language, but I'm not necessarily trying to convince anyone to actually use F#. Still, I'll include some general resources at the end just in case, as I do think it's worth at least a look at some of its ideas whether you use it or not, especially if you're unfamiliar with FP languages. Some features I mention might not be F#-specific but are still included since they are part of F#.
 
 Also, some examples leverage [the F#+ library](https://github.com/fsprojects/FSharpPlus/), which enables writing more FP-style code than you would see in pure F#. (I suppose you can consider it like writing more Haskell-like code in F#.) However, it's use is completely optional, and I'm reasonably confident most people don't use it. Personally, though, I've found it very helpful for FP study and applying some of the concepts I've [learned in Haskell](/2026/06/20/haskell.html), and I find it a joy to use, so I've been adding it to all of of my .NET solutions.
+
+Lastly, if you're interested in what you see but Microsoft is a non-starter for you, check out [OCaml](https://ocaml.org/), the language that largely inspired F#. They are quite similar, so if you know one, you already know a lot of the other. They each have their own extras, though. (For example, while F# has CEs, OCaml has [polymorphic variants](https://ocaml.org/manual/5.5/polyvariant.html), [GADTs](https://ocaml.org/manual/5.5/gadts-tutorial.html), and very fast compiler.) I might write about it too if I get more experience with it.
+
 
 Okay, let's get started already!
 
@@ -198,11 +203,9 @@ Another simple function composition example in which I combine four functions in
 
 You might or might not like this style of coding—and that's fine! At the least, perhaps this breakneck tour was a bit interesting. I didn't include more standard entries like [options](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/options), [results](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/results), or [the pipeline operator](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/functions/#pipelines), all of which can be found in other languages too.
 
-One of F#'s strengths as an FP-first language is that it remains multi-paradigm and allows you to only use FP as much as you want. It's possible to [write OOP F#](https://fsharpforfunandprofit.com/series/object-oriented-programming-in-fsharp/) since it supports [classes](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/classes), [interfaces](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/interfaces), [methods](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/members/methods), etc., and has [interop with C#](https://zetcode.com/fsharp/csharp-interop/).
+One of F#'s strengths as an FP-first language is that it remains multi-paradigm and allows you to only use FP as much as you want. It's possible to [write OOP F#](https://fsharpforfunandprofit.com/series/object-oriented-programming-in-fsharp/) since it supports [classes](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/classes), [interfaces](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/interfaces), [methods](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/members/methods), etc., and has [interop with C#](https://zetcode.com/fsharp/csharp-interop/). I still have a lot to learn about it myself. I haven't used [units of measure](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/units-of-measure) or [Fable](https://fable.io/docs/index.html) (for targeting other languages), for example.
 
-I still have a lot to learn about it myself. I haven't used [units of measure](https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/units-of-measure) or [Fable](https://fable.io/docs/index.html) (for targeting other languages), for example.
-
-Bonus: If you're generally interested but Microsoft is a non-starter for you, check out [OCaml](https://ocaml.org/), the language that largely inspired F#. They are quite similar, so if you know one, you already know a lot of the other. They each have their own extras, though. (For example, while F# has CEs, OCaml has [polymorphic variants](https://ocaml.org/manual/5.5/polyvariant.html), [GADTs](https://ocaml.org/manual/5.5/gadts-tutorial.html), and very fast compiler.) I might write about it too once I get more experience with it.
+I might write more about other languages on my radar someday too, such as Haskell, OCaml, Rust, etc.
 
 Thanks for reading!
 
